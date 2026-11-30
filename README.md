@@ -14,6 +14,7 @@ This repository contains my Git and GitHub learning materials.
 ## Learning Project
 
 Student Grade Calculator
+This is a practice change for learning git fetch and git pull
 
 ## Author
 
